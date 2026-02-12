@@ -51,16 +51,7 @@ git checkout -b yourname_feature-name
 ```bash
 git add .
 git commit -m "اكتب هنا وصفاً بسيطاً لما قمت بتغييره"
-
-```
-
-#### 5. رفع الكود إلى GitHub
-
-قم برفع الفرع الجديد إلى حسابك:
-
-```bash
-git push origin yourname_feature-name
-
+git push
 ```
 
 #### 6. إرسال طلب سحب (Pull Request)
