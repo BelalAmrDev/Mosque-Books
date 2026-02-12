@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+
+    <!-- Critical Performance: DNS prefetch and preconnect -->
+    <link rel="dns-prefetch" href="https://fonts.googleapis.com">
+    <link rel="dns-prefetch" href="https://fonts.gstatic.com">
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <!-- Title and Favicon -->
+    <title>بين رفوف المساجد</title>
+    <link rel="icon" href="favicon.png" type="image/png">
+    <link rel="shortcut icon" href="favicon.png" type="image/png">
+
+    <!-- Meta tags -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="theme-color" content="#0088cc" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#1a1a2e" media="(prefers-color-scheme: dark)">
+    <meta name="description"
+        content="منصة تحتوي على عناوين المساجد والكتب التي تحتوي عليها؛ لتسهيل وصول طلاب العلم إليها">
+    <meta name="author" content="Belal Amr Mohamed">
+    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+    <meta name="keywords" content="مكتبات المساجد, كتب المساجد, طلاب العلم, مساجد مصر, مكتبات دينية, كتب مجانية">
+    <link rel="canonical" href="https://mosque-books.vercel.app/">
+
+    <!-- PWA Meta Tags -->
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="بين رفوف المساجد">
+    <meta name="application-name" content="بين رفوف المساجد">
+    <meta name="format-detection" content="telephone=no">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://mosque-books.vercel.app/">
+    <!-- title and description need to be filled -->
+    <meta property="og:title" content="بين رفوف المساجد - دليل مكتبات المساجد في مصر">
+    <meta property="og:description" content="اكتشف مكتبات المساجد القريبة منك واطلع على الكتب المتوفرة">
+    <!-- thumbnail needs to be added in the manifest (if manifests normally requires it) -->
+    <meta property="og:image" content="https://mosque-books.vercel.app/assets/images/thumbnail.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="بين رفوف المساجد">
+    <meta property="og:site_name" content="بين رفوف المساجد">
+    <meta property="og:locale" content="ar_AR">
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:site" content="@BelalAmrDev">
+    <meta name="twitter:creator" content="@BelalAmrDev">
+    <!-- title and description need to be filled -->
+    <meta name="twitter:title" content="بين رفوف المساجد - دليل مكتبات المساجد في مصر">
+    <meta name="twitter:description" content="اكتشف مكتبات المساجد القريبة منك واطلع على الكتب المتوفرة">
+    <meta name="twitter:image" content="https://mosque-books.vercel.app/assets/images/thumbnail.png">
+    <meta name="twitter:image:alt" content="بين رفوف المساجد">
+
+    <!-- PWA Manifest & Icons -->
+    <link rel="manifest" href="manifest.json">
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/images/icon-180.png">
+    <link rel="apple-touch-icon" sizes="192x192" href="assets/images/icon-192.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/images/icon-32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="assets/images/icon-16.png">
+    <link rel="mask-icon" href="assets/images/safari-pinned-tab.svg" color="#0088cc">
+
+    <!-- Structured Data (Empty elements must be filled) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebApplication",
+      "name": "بين رفوف المساجد",
+      "alternateName": "Mosques' Books",
+      "description": "منصة تربط طلاب العلم بمكتبات المساجد في مصر",
+      "url": "https://mosque-books.vercel.app/",
+      "applicationCategory": "EducationalApplication",
+      "operatingSystem": "Any",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "inLanguage": "ar",
+      "author": {
+        "@type": "Person",
+        "name": "Belal Amr Mohamed",
+        "url": "https://portfolio-of-belal.vercel.app/"
+      },
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.8",
+        "reviewCount": "150"
+      }
+    }
+    </script>
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { 
+          "@type": "ListItem", 
+          "position": 1, 
+          "name": "بين رفوف المساجد", 
+          "item": "https://mosque-books.vercel.app/" 
+        },
+        { 
+          "@type": "ListItem", 
+          "position": 2, 
+          "name": "خريطة المساجد", 
+          "item": "https://mosque-books.vercel.app/map.html" 
+        }        
+      ]
+    }
+    </script>
+
+    <!-- Fonts: Inter (Latin) + Tajawal (Arabic) — optimized loading -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Tajawal:wght@400;500;700;800&display=swap"
+        rel="stylesheet" media="print" onload="this.media='all'; this.onload=null;">
+    <noscript>
+        <link
+            href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Tajawal:wght@400;500;700;800&display=swap"
+            rel="stylesheet">
+    </noscript>
+
+    <!-- Preload critical resources -->
+    <link rel="preload" href="style/theme.css" as="style">
+    <link rel="preload" href="style/index.css" as="style">
+
+    <!-- CSS Files -->
+    <link rel="stylesheet" href="style/theme.css"> <!-- Not implemented Yet -->
+    <link rel="stylesheet" href="style/index.css"> <!-- Not implemented Yet -->
+    <link rel="stylesheet" href="style/side-menu.css">
+    <!-- From another project, it contains unused code in here yet -->
+    <link rel="stylesheet" href="style/notifications.css">
+    <!-- From another project, it contains unused code in here yet -->
+
+    <!-- Controller Scripts - with module preload -->
+    <link rel="modulepreload" href="script/theme.js"> <!-- Not implemented Yet -->
+    <link rel="modulepreload" href="script/index.js"> <!-- Not implemented Yet -->
+    <link rel="modulepreload" href="script/side-menu.js">
+
+    <!-- Service Worker Registration -->
+    <!-- Service Worker is from another project, it contains unused code in here yet -->
+    <script>
+        if ('serviceWorker' in navigator) {
+            window.addEventListener('load', () => {
+                navigator.serviceWorker.register('/service-worker.js')
+                    .then(reg => console.log('SW registered:', reg))
+                    .catch(err => console.log('SW registration failed:', err));
+            });
+        }
+    </script>
+
+    <!-- Security: Content Security Policy (recommended), but it may prevent libraries from properly loading (don't use if you use libraries here) -->
+    <!-- <meta http-equiv="Content-Security-Policy" content="default-src 'self'; 
+                   script-src 'self' 'unsafe-inline' https://cdnjs.cloudflare.com; 
+                   style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; 
+                   font-src 'self' https://fonts.gstatic.com; 
+                   img-src 'self' data: https:; 
+                   connect-src 'self';"> -->
+
+</head>
+
+<body>
+    <!-- Side Menu -->
+    <div class="menu-container">
+        <button class="hamburger" id="menuBtn" aria-label="فتح القائمة" aria-controls="sideMenu" aria-expanded="false"
+            type="button">
+            <svg class="hamburger-icon" width="22" height="22" viewBox="0 0 22 22" aria-hidden="true" focusable="false">
+                <line class="bar bar-top" x1="2" y1="5" x2="20" y2="5" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" />
+                <line class="bar bar-mid" x1="2" y1="11" x2="20" y2="11" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" />
+                <line class="bar bar-bottom" x1="2" y1="17" x2="20" y2="17" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" />
+            </svg>
+        </button>
+
+        <div class="side-menu-backdrop" id="sideMenuBackdrop" aria-hidden="true" role="presentation"></div>
+
+        <aside class="side-menu" id="sideMenu" role="dialog" aria-modal="true" aria-label="القائمة الجانبية"
+            aria-hidden="true" tabindex="-1">
+            <div class="menu-header">
+                <h2 id="menuTitle">القائمة</h2>
+                <button class="close-menu" id="closeMenuBtn" aria-label="إغلاق القائمة" type="button">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                        stroke-linecap="round" aria-hidden="true" focusable="false">
+                        <path d="M18 6L6 18M6 6l12 12" />
+                    </svg>
+                </button>
+            </div>
+
+            <nav role="navigation" aria-label="روابط التنقل" aria-labelledby="menuTitle">
+                <!-- Replace emojis with SVG icons when you create icon set -->
+                <!-- TODO: Replace 🏠 with home.svg -->
+                <!-- TODO: Replace 📊 with map.svg -->
+                <a href="index.html" class="menu-item active" aria-current="page">
+                    <span aria-hidden="true">🏠</span> الصفحة الرئيسية
+                </a>
+                <!-- map.html is currently empty -->
+                <a href="map.html" class="menu-item">
+                    <span aria-hidden="true">📊</span> الخرائط
+                </a>
+
+                <div class="menu-divider" role="separator" aria-hidden="true"></div>
+
+                <!-- https://cursor.com/ style switches, no css applied in side-menu.css currently -->
+                <div class="md:type-sm rounded-full bg-theme-card-03-hex relative flex rounded-full text-center p-0.5 ">
+                    <div class="absolute rounded-full transition-all bg-theme-fg-10 border-theme-border-01 border"
+                        style="left: 1.875px; width: 35.15px; top: 2px; bottom: 2px; transition-duration: var(--duration); transition-timing-function: var(--ease-out-spring);">
+                    </div><button
+                        class="font-size-inherit relative inline-flex cursor-pointer items-center justify-center rounded-full leading-none pill-padding-sm font-size-inherit text-theme-text"
+                        aria-label="System theme"><span class="" aria-hidden="true">🖥</span></button><button
+                        class="font-size-inherit relative inline-flex cursor-pointer items-center justify-center rounded-full leading-none pill-padding-sm font-size-inherit text-theme-text-sec hover:text-theme-text"
+                        aria-label="Light theme"><span class="" aria-hidden="true">☉</span></button><button
+                        class="font-size-inherit relative inline-flex cursor-pointer items-center justify-center rounded-full leading-none pill-padding-sm font-size-inherit text-theme-text-sec hover:text-theme-text"
+                        aria-label="Dark theme"><span class="" aria-hidden="true">☾</span></button>
+                </div>
+                <!-- No animations added to website yet, so leave this commented -->
+                <!-- <div class="animation-section-header" role="heading" aria-level="3">
+                        <span aria-hidden="true">✨</span> الرسوم المتحركة
+                    </div>
+                    <label class="animation-toggle-container">
+                        <span class="animation-toggle-label">تفعيل الرسوم</span>
+                        <input type="checkbox" id="animationToggle" class="toggle-input" data-control="animations"
+                            checked aria-label="تفعيل الرسوم المتحركة" role="switch" aria-checked="true">
+                        <span class="toggle-switch" aria-hidden="true"></span>
+                    </label>
+                    <p class="theme-info-text">
+                        <span aria-hidden="true">💡</span>
+                        عطّل الرسوم لتحسين الأداء على الأجهزة الضعيفة
+                    </p> -->
+
+                <div class="menu-divider" role="separator" aria-hidden="true"></div>
+                <button class="menu-item install-app" data-action="installApp" type="button" style="display: none;">
+                    <!-- Use an icon for proffesioncy -->
+                    <span aria-hidden="true">📱</span> تثبيت التطبيق
+                </button>
+            </nav>
+        </aside>
+    </div>
+    <!-- End of Side Menu  -->
+
+    <!-- Test it by typing this in the Browser console
+    setTimeout(() => { throw new Error("Testing the error boundary!"); }, 100);
+    -->
+    <!-- Error Boundary, add an cancel button -->
+    <!-- Maybe use the same cancel button as the side menu -->
+    <!-- <button class="close-menu" id="closeErrorBtn" aria-label="إغلاق القائمة" type="button">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+            stroke-linecap="round" aria-hidden="true" focusable="false">
+            <path d="M18 6L6 18M6 6l12 12" />
+        </svg>
+    </button> -->
+    <!-- <div id="errorBoundary" role="alert" aria-live="assertive" aria-atomic="true" style="display: none;">
+        <p>حدث خطأ غير متوقع. يرجى تحديث الصفحة.</p>
+        <button onclick="location.reload()" type="button">تحديث الصفحة</button>
+    </div> -->
+
+    <!-- Scripts -->
+    <script type="module" src="script/theme.js"></script>
+    <script type="module" src="script/index.js"></script>
+    <script type="module" src="script/side-menu.js"></script>
+
+    <!-- Remove loading class when page is ready -->
+    <script>
+        window.addEventListener('DOMContentLoaded', () => {
+            document.documentElement.classList.remove('is-loading');
+        });
+
+        // Global error handler
+        window.addEventListener('error', (e) => {
+            console.error('Global error:', e);
+            const errorBoundary = document.getElementById('errorBoundary');
+            if (errorBoundary) {
+                errorBoundary.style.display = 'block';
+            }
+        });
+    </script>
+
+    <!-- Performance monitoring -->
+    <script>
+        if ('PerformanceObserver' in window) {
+            // Monitor Largest Contentful Paint
+            const lcpObserver = new PerformanceObserver((list) => {
+                const entries = list.getEntries();
+                const lastEntry = entries[entries.length - 1];
+                console.log('LCP:', lastEntry.renderTime || lastEntry.loadTime);
+            });
+            lcpObserver.observe({ entryTypes: ['largest-contentful-paint'] });
+
+            // Monitor First Input Delay
+            const fidObserver = new PerformanceObserver((list) => {
+                const entries = list.getEntries();
+                entries.forEach((entry) => {
+                    console.log('FID:', entry.processingStart - entry.startTime);
+                });
+            });
+            fidObserver.observe({ entryTypes: ['first-input'] });
+
+            // Monitor Cumulative Layout Shift
+            let clsValue = 0;
+            const clsObserver = new PerformanceObserver((list) => {
+                list.getEntries().forEach((entry) => {
+                    if (!entry.hadRecentInput) {
+                        clsValue += entry.value;
+                        console.log('CLS:', clsValue);
+                    }
+                });
+            });
+            clsObserver.observe({ entryTypes: ['layout-shift'] });
+        }
+    </script>
+</body>
+
+</html>

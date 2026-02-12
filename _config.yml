@@ -1,0 +1,39 @@
+# ------------------------------------
+# SITE CONFIGURATION
+# ------------------------------------
+title: "بين رفوف المساجد"
+description: "منصة تحتوي على عناوين المساجد والكتب التي تحتوي عليها؛ لتسهيل وصول طلاب العلم إليها"
+author: "Belal Amr Mohamed"
+email: "belalamrofficial@gmail.com"
+
+# ------------------------------------
+# URL SETTINGS
+# ------------------------------------
+url: "https://mosque-books.vercel.app"
+baseurl: "/"
+
+# ------------------------------------
+# BUILD SETTINGS
+# ------------------------------------
+include:
+  - manifest.json
+  - service-worker.js
+  - robots.txt
+  - sitemap.xml
+
+exclude:
+  - README.md
+  - LICENSE
+  - .gitignore
+
+# ------------------------------------
+# PLUGINS
+# ------------------------------------
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+# ------------------------------------
+# THEME SETTINGS
+# ------------------------------------
+theme: null
